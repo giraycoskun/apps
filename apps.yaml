@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "apps": [
+    {
+      "slug": "tally",
+      "name": "Tally",
+      "description": "Local-first habit tracker",
+      "repo": "giraycoskun/Tally",
+      "defaultBranch": "main",
+      "platforms": [
+        "iOS",
+        "Web",
+        "Server"
+      ],
+      "homepage": null,
+      "docsUrl": "https://giraycoskun.github.io/Tally/",
+      "liveUrls": [],
+      "releasePattern": "latest",
+      "tagPattern": "*",
+      "workflows": [
+        "ci.yml",
+        "ios-release.yml",
+        "pages.yml"
+      ],
+      "checks": [
+        "ci.yml"
+      ],
+      "assets": [
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/icon-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/docs/assets/logo.svg",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/Tally/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/public/apple-touch-icon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/public/favicon.svg",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/docs/assets/ios-home.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/docs/assets/ios-stats.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/home.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/settings.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/stats.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/public/pwa-192.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/public/pwa-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/Tally/main/public/screenshots/ios-home.png",
+        "https://images.giraycoskun.dev/ss-tally-home.png",
+        "https://images.giraycoskun.dev/ss-tally-home-2.png",
+        "https://images.giraycoskun.dev/ss-tally-stats.png",
+        "https://images.giraycoskun.dev/ss-tally-settings.png"
+      ],
+      "sync": {
+        "enabled": false
+      }
+    },
+    {
+      "slug": "hubblarr",
+      "name": "Hubblarr",
+      "description": "Self-hosted media management dashboard and iOS client",
+      "repo": "giraycoskun/hubblarr",
+      "defaultBranch": "main",
+      "platforms": [
+        "iOS",
+        "Web",
+        "Server"
+      ],
+      "homepage": "https://giraycoskun.github.io/hubblarr/",
+      "docsUrl": "https://giraycoskun.github.io/hubblarr/",
+      "liveUrls": [
+        "https://hubblarr.vps.giraycoskun.dev"
+      ],
+      "releasePattern": "latest",
+      "tagPattern": "*",
+      "workflows": [
+        "ci.yml",
+        "ios-release.yml",
+        "pages.yml"
+      ],
+      "checks": [
+        "ci.yml"
+      ],
+      "assets": [
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/icon-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/icons/icon-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/assets/logo.svg",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/Hubblarr/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/AppIcon.svg",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/apple-touch-icon.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/favicon.svg",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/icons/icon-192.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/icons/icon-maskable-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/icons/icon-maskable.svg",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/icons/icon.svg",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/dashboard.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/ios-calendar.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/ios-dashboard.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/ios-downloads.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/ios-library.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/docs/screenshots/ios-media-detail.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/dashboard.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/downloads.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/library.png",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/ios-calendar.webp",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/ios-dashboard.webp",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/ios-downloads.webp",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/ios-library.webp",
+        "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/pwa-dashboard.webp"
+      ],
+      "sync": {
+        "enabled": false
+      }
+    }
+  ],
+  "needs_review": [
+    {
+      "name": "Spotmark",
+      "reason": "Public repository could not be verified under giraycoskun."
+    }
+  ]
+}

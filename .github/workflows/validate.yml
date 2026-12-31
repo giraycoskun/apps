@@ -13,4 +13,4 @@ jobs:
         with:
           node-version: 24
       - run: npm run validate && npm run render
-      - run: git diff --exit-code -- README.md data/apps.json site/index.html
+      - run: git diff --exit-code -- README.md data/apps.json site/index.html site/altstore.json

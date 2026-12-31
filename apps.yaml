@@ -46,7 +46,8 @@
       ],
       "sync": {
         "enabled": true
-      }
+      },
+      "altstore": "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore.json"
     },
     {
       "slug": "hubblarr",
@@ -103,7 +104,8 @@
       ],
       "sync": {
         "enabled": true
-      }
+      },
+      "altstore": "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore.json"
     },
     {
       "slug": "spotmark",
@@ -173,7 +175,8 @@
       ],
       "sync": {
         "enabled": true
-      }
+      },
+      "altstore": "https://spotmark.vps.giraycoskun.dev/altstore.json"
     }
   ],
   "needs_review": []

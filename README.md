@@ -1,6 +1,6 @@
 # Giray Coşkun · Apps
 
-[Browse the catalog](https://giraycoskun.github.io/apps/)
+[Browse the catalog](https://giraycoskun.github.io/apps/) · [AltStore source](https://giraycoskun.github.io/apps/altstore.json)
 
 Each app owns its source, releases, tags, issues, secrets and deployment configuration. This workspace owns the public catalog, snapshots, templates and automation.
 

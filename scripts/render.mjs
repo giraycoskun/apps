@@ -1,3 +1,4 @@
+import {renderFeed} from './altstore.mjs'
 import fs from 'node:fs'
 import {apps,needs_review} from './validate.mjs'
 const resources=JSON.parse(fs.readFileSync('data/resources.json'))
@@ -9,6 +10,7 @@ const rows=apps.map(a=>{
   }
   return {...a,snapshot}
 })
+renderFeed(rows)
 const write=fs.writeFileSync
 write('data/apps.json',JSON.stringify({schemaVersion:1,apps:rows,needs_review},null,2)+'\n')
 const ci=a=>a.snapshot.workflows.filter(w=>a.checks.includes(w.path.split('/').pop()))
@@ -48,4 +50,4 @@ nav{flex-wrap:wrap;gap:6px}a{color:#145c50}nav a{font-size:14px;background:#e6f4
 a:hover{text-decoration:underline}section{margin-top:28px;align-items:start;gap:3%}section a{width:31%}section img{width:100%;border-radius:12px;box-shadow:0 4px 14px #10242122}footer{margin:28px 0}
 </style>
 <body><small>GIRAY COŞKUN / SOFTWARE</small><h1>Apps</h1><main>${cards.join('\n')}</main>
-<footer>${link('https://github.com/giraycoskun/apps','Workspace on GitHub')}</footer></body></html>\n`)
+<footer><a href="altstore.json">AltStore source</a> · ${link('https://github.com/giraycoskun/apps','Workspace on GitHub')}</footer></body></html>\n`)

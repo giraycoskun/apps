@@ -1,3 +1,4 @@
+import {fetchListing} from './altstore.mjs'
 import fs from 'node:fs'
 import {apps} from './validate.mjs'
 const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN
@@ -45,7 +46,7 @@ for (const app of apps) {
       assets.push({source,file,size})
     } catch(e){ skipped.push({source,reason:e.message});console.warn(source,e.message) }
   }
-  records[app.slug]={description,homepage,topics,default_branch,language,visibility,archived,
+  records[app.slug]={listing:await fetchListing(app),description,homepage,topics,default_branch,language,visibility,archived,
     release:release && {tag:release.tag_name,url:release.html_url,notes:release.body,published:release.published_at},
     tags,workflows,assets,skipped}
   console.log(app.name,assets.length)

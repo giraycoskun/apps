@@ -47,7 +47,102 @@
       "sync": {
         "enabled": true
       },
+      "altstore": "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore.json",
       "snapshot": {
+        "listing": {
+          "name": "Tally",
+          "bundleIdentifier": "giraycoskun.dev.Tally",
+          "developerName": "Giray Coskun",
+          "subtitle": "Simply Habit Tracking",
+          "localizedDescription": "A local-first habit tracker with a Home Screen widget.",
+          "iconURL": "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/icon-512.png",
+          "tintColor": "#3a3471",
+          "category": "utilities",
+          "screenshots": [
+            "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/home.png",
+            "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/stats.png",
+            "https://raw.githubusercontent.com/giraycoskun/Tally/main/ios/altstore/screenshots/settings.png"
+          ],
+          "versions": [
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/ios-v1.4.2/Tally.ipa",
+              "size": 4773608,
+              "version": "1.4.2",
+              "date": "2026-12-31T10:13:55Z",
+              "localizedDescription": "Tally Today widget Layout option (Today Section or Square Grid) in small, medium and large sizes, a partial gradient progress ring, a This week section containing only weekly habits with weekly progress, and a seven-week Square Grid activity heatmap. Existing tap-to-complete actions work in every layout.\nOptional account sync in Settings: create or connect an account, replicate habits and entries with conflict resolution and tombstones, store sessions in Keychain, and restore synced data after reinstall.\nMark Done action on habit reminders completes one step using the existing day-boundary rules, advances multi-count habits once, never undoes completion and republishes the widget snapshot.\nJSON export/import restores settings and notification history, includes pending widget toggles and requests notification permission after import when restored reminders need it.\nWidget snapshots store seven weeks of daily counts with legacy seven-day snapshot expansion.\nSideload installation guidance now leads with SideStore and documents AltStore, iloader and the optional app-only LiveContainer path.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/ios-v1.4.1/Tally.ipa",
+              "size": 4592500,
+              "version": "1.4.1",
+              "date": "2026-12-27T14:47:27Z",
+              "localizedDescription": "Tally Today Home Screen widget in small and medium sizes with tap-to-complete controls: the small action pill completes the next unfinished habit (advancing multi-count habits one step at a time and showing \"All done today\" when complete), and medium checkmarks toggle completion for today including undo. Widget taps update the shared App Group snapshot immediately and queue pending toggles that Tally replays into SwiftData on launch or foreground.\nNotifications tab with an unread badge and local notification history, permission guidance, unread rows, a Settings notification history link and tap-to-open habit routing. Foreground reminders present banners and are recorded in the inbox.\nDelivered notifications stay in Notification Center when Tally opens; only the app icon badge resets on activation. Delivered notifications are synced into the inbox on launch and foreground activation.\nSideload IPA builds ad-hoc sign Tally and the Tally Widgets extension with the shared App Group and verify the widget extension, App Intents metadata, ad-hoc signatures and the App Group entitlement.\nReminder rescheduling no longer races with asynchronous cancellation and deletes newly scheduled notifications.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/ios-v1.4.0/Tally.ipa",
+              "size": 4352744,
+              "version": "1.4.0",
+              "date": "2026-12-22T11:37:47Z",
+              "localizedDescription": "Shared semantic version with the web/PWA app (1.4.0).\nHabit list normalizes legacy or duplicate sort order when habits change.\nReminders are rescheduled after JSON import; reminders disabled in imported data are cancelled.\nSettings About row no longer repeats the word \"Version\".",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.3.1/Tally.ipa",
+              "size": 4322849,
+              "version": "1.3.1",
+              "date": "2026-03-01T14:47:12Z",
+              "localizedDescription": "automated release for version: 1.3.1"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.3.0/Tally.ipa",
+              "size": 4313676,
+              "version": "1.3.0",
+              "date": "2026-02-07T20:18:08Z",
+              "localizedDescription": "automated release for version: 1.3.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.2.0/Tally.ipa",
+              "size": 4291604,
+              "version": "1.2.0",
+              "date": "2026-02-07T19:56:11Z",
+              "localizedDescription": "automated release for version: 1.2.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.1.2/Tally.ipa",
+              "size": 4266913,
+              "version": "1.1.2",
+              "date": "2026-02-07T12:12:18Z",
+              "localizedDescription": "automated release for version: 1.1.2"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v.1.1.2/Tally.ipa",
+              "size": 4266913,
+              "version": ".1.1.2",
+              "date": "2026-02-07T11:27:15Z",
+              "localizedDescription": "automated release for version: .1.1.2"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.1.1/Tally.ipa",
+              "size": 4266913,
+              "version": "1.1.1",
+              "date": "2026-02-06T14:08:32Z",
+              "localizedDescription": "automated release for version: 1.1.1"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/Tally/releases/download/v1.0.0/app-unsigned.ipa",
+              "size": 2600000,
+              "version": "1.0.0",
+              "date": "2026-02-04T13:41:00+01:00",
+              "localizedDescription": "initial release"
+            }
+          ],
+          "appPermissions": {
+            "entitlements": [],
+            "privacy": {}
+          }
+        },
         "description": "A simple habit tracking app for iOS ",
         "homepage": "",
         "topics": [],
@@ -244,7 +339,150 @@
       "sync": {
         "enabled": true
       },
+      "altstore": "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore.json",
       "snapshot": {
+        "listing": {
+          "name": "Hubblarr",
+          "bundleIdentifier": "dev.giraycoskun.hubblarr",
+          "developerName": "Giray Coskun",
+          "subtitle": "Your self-hosted media stack",
+          "localizedDescription": "A native SwiftUI client for a self-hosted Hubblarr gateway. Browse Sonarr and Radarr, manage downloads, approve Seerr requests, read integration health and receive local alerts without exposing upstream API keys to your phone.\n\nThis is an unsigned build for AltStore and SideStore. Sign in with your own Apple ID; no paid Apple Developer account is required.\n\nFeatures:\n• Dashboard with library health, service health, live download speed and upcoming releases\n• Search, filter, add, monitor, search and remove media\n• Release search and grab\n• qBittorrent and SABnzbd queues with pause, resume, recheck, reannounce and delete\n• Calendar of recent and upcoming episodes and releases\n• Inbox with unread state, mark read, local alerts and background refresh\n• Seerr request approval, Bazarr, Prowlarr, Jellyfin and Beszel views\n• Face ID app lock, Keychain session and offline read-only cache\n• Household members and per-service grants for the owner\n\nHubblarr stores service credentials only on your gateway. The app keeps its own session in the iOS Keychain.",
+          "iconURL": "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/icon-512.png",
+          "tintColor": "#3DD6C0",
+          "category": "utilities",
+          "screenshots": [
+            "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/dashboard.png",
+            "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/library.png",
+            "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/ios/altstore/screenshots/downloads.png"
+          ],
+          "versions": [
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.4/Hubblarr.ipa",
+              "size": 1329744,
+              "version": "0.5.4",
+              "date": "2026-12-27T15:02:43Z",
+              "localizedDescription": "Beszel setup and editing now use the Beszel account email and password\ninstead of an API key, with support for entering the 6-digit email MFA code\nwhen the account requires it. Existing API-key connections remain editable\nand ask for an email and password to switch to password sign-in.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.3/Hubblarr.ipa",
+              "size": 1342300,
+              "version": "0.5.3",
+              "date": "2026-12-24T08:31:45Z",
+              "localizedDescription": "Movie details now include a View on Letterboxd link when a TMDB or IMDb ID\nis available.\nJellyfin Active streams now counts only sessions that are playing, while\npaused sessions remain visible in Active sessions with a Paused status and\nidle clients without a playing item are excluded.\nGrimmory books and audiobooks now load their covers through the\nauthenticated gateway image proxy.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.2/Hubblarr.ipa",
+              "size": 1338156,
+              "version": "0.5.2",
+              "date": "2026-12-23T12:19:43Z",
+              "localizedDescription": "Sonarr and Radarr now have native integration overviews showing health\nissues, download queue, missing episodes or movies, recently added titles,\nroot-folder storage and server version.\nIntegration overviews now render status-rich sections with item status,\nprogress, section totals, header details and friendly stale or outage states.\nService setup is picker-first with persistent credential guidance, custom\nheaders collapsed under optional settings and webhook controls limited to\nSonarr and Radarr.\nSonarr and Radarr tiles on the Dashboard now open their native integration\ndetail screens instead of switching to Library.\nLibrary filters are grouped into a Filters sheet with muted Unreleased\nbadges, media details use media-specific stats, and Downloads shows compact\nqueue summaries with status filtering.\nThe unread notification count now appears only on the Dashboard bell button\ninstead of also on the More tab.\nOpening a local notification now marks the corresponding inbox item read and\nupdates the unread badge and app icon count.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.1/Hubblarr.ipa",
+              "size": 1270258,
+              "version": "0.5.1",
+              "date": "2026-12-22T10:33:11Z",
+              "localizedDescription": "The Calendar screen again shows only the TV and Movies filters instead of\nincluding truncated Books and Audiobooks options.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.5.0/Hubblarr.ipa",
+              "size": 1270396,
+              "version": "0.5.0",
+              "date": "2026-12-21T21:34:05Z",
+              "localizedDescription": "The Library now includes books and audiobooks from connected Grimmory and\nAudiobookshelf services, with Books and Audiobooks filters shown when those\nservices are enabled, author and format metadata, and read-only details.\nThe More screen now checks enabled services automatically and shows\nonline, offline or checking status instead of falling back to Enabled\nafter a service is added or changed.\nRelative gateway artwork URLs that include query parameters now load in the\nimage cache.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.4.2/Hubblarr.ipa",
+              "size": 1255352,
+              "version": "0.4.2",
+              "date": "2026-12-21T07:41:58Z",
+              "localizedDescription": "The Library screen now has an On disk filter next to Missing.\nLibrary titles without files show Unreleased while their Radarr\nminimum-availability release date is still ahead, and release-date sorting\nuses that date.\nDashboard, More, Add service and member access service lists now use the\nsame Media, *arr, Downloads, Integrations and Monitoring groups as the\nlanding page, with matching group icons.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.4.1/Hubblarr.ipa",
+              "size": 1241024,
+              "version": "0.4.1",
+              "date": "2026-12-20T18:29:57Z",
+              "localizedDescription": "The Library screen can now be sorted by name, release date, date added or\nruntime, with ascending/descending options for each.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.4.0/Hubblarr.ipa",
+              "size": 1232633,
+              "version": "0.4.0",
+              "date": "2026-12-20T17:25:20Z",
+              "localizedDescription": "Read-only Audiobookshelf and Grimmory integrations, including add/edit\nservice forms with the right credential fields and native integration detail\nscreens for library metrics, recent activity and server health.\nSaving or enabling a service now tests the connection immediately, shows\nthe result inline, and keeps the editor open when the connection fails.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.3.0/Hubblarr.ipa",
+              "size": 1229183,
+              "version": "0.3.0",
+              "date": "2026-12-20T12:51:13Z",
+              "localizedDescription": "The Inbox now displays event-specific icons for library additions, deletions,\nupgrades and server access problems/recoveries, with deep links to the media\nor affected service.\nNotification settings describe the gateway's automatic library and server\naccess alerts and how they arrive as local notifications.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.2.5/Hubblarr.ipa",
+              "size": 1228290,
+              "version": "0.2.5",
+              "date": "2026-12-19T07:42:29Z",
+              "localizedDescription": "The Library screen now has a Watched filter backed by connected Jellyfin\nservers, alongside the Missing filter.\nAdding a Sonarr series now offers episode monitoring choices including all\nepisodes, future episodes, first season only, latest season, missing or\nexisting episodes, pilot and none.\nRead-only Uptime Kuma integration support is now available, including\ncredential-free setup for public status pages.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.2.4/Hubblarr.ipa",
+              "size": 1218570,
+              "version": "0.2.4",
+              "date": "2026-12-16T18:19:13Z",
+              "localizedDescription": "Calendar movie rows now show the release kind (Digital, Physical or\nCinemas) next to the date instead of a midnight UTC clock time, and rows\nwithout files stay Unreleased until the gateway's Radarr release date has\npassed, showing Missing only afterward.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.2.3/Hubblarr.ipa",
+              "size": 1206343,
+              "version": "0.2.3",
+              "date": "2026-12-16T13:53:49Z",
+              "localizedDescription": "Calendar movie rows show which release date the gateway uses (digital,\nphysical or cinemas) next to the date, and rows with date-only values now\ndisplay the date instead of nothing.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.2.2/Hubblarr.ipa",
+              "size": 1217335,
+              "version": "0.2.2",
+              "date": "2026-12-16T11:51:56Z",
+              "localizedDescription": "The hosted demo server (`https://hubblarr.vps.giraycoskun.dev`) is now the\ndefault gateway URL on the sign-in screen, with a Use demo action when a\ndifferent server is entered.\nFailed sign-ins now show the gateway's real authentication error, such as\n\"Incorrect username or password\", instead of an expired-session message.\nLibrary and Missing now load tracked titles on first open and reload cleanly\nwhen filters, search, service or library revision changes.\nCalendar entries without files are labeled Unreleased when their date is\ntoday or upcoming, and Missing only for past dates.\nThe AltStore source declares the Face ID and Local Network privacy\npermissions used by the app.",
+              "minOSVersion": "17.0"
+            },
+            {
+              "downloadURL": "https://github.com/giraycoskun/hubblarr/releases/download/ios-v0.2.1/Hubblarr.ipa",
+              "size": 1216736,
+              "version": "0.2.1",
+              "date": "2026-12-16T11:02:48Z",
+              "localizedDescription": "First public unsigned IPA for AltStore and SideStore, signed with your own\nfree Apple ID. No paid Apple Developer account is required.\nNative SwiftUI client for iPhone and iPad with dashboard, library, calendar,\ndownloads, inbox, Seerr approvals, integrations, household settings, Face ID\nlock and offline read cache.\nThe release workflow now attaches the unsigned IPA and updated AltStore\nsource to a draft GitHub release and publishes it last, so GitHub's\nimmutable-release protection locks a complete release.\nIPA verification now receives the release version, and an interrupted draft\nrelease can be resumed from `main` with the tag as input.\n`ios-v0.2.0` was published without assets before the immutable-release\nordering was fixed and cannot be modified; install or update from `ios-v0.2.1`.\nWidgets, Siri/App Intents and APNs are not included because free self-signing\ncannot reliably provide App Group and push entitlements. Local notifications\ndepend on iOS background refresh timing.",
+              "minOSVersion": "17.0"
+            }
+          ],
+          "appPermissions": {
+            "entitlements": [],
+            "privacy": [
+              {
+                "name": "FaceID",
+                "usageDescription": "Unlock Hubblarr without typing your password each time."
+              },
+              {
+                "name": "LocalNetwork",
+                "usageDescription": "Hubblarr connects to your self-hosted gateway on your local network."
+              }
+            ]
+          }
+        },
         "description": null,
         "homepage": "https://giraycoskun.github.io/hubblarr/",
         "topics": [],
@@ -513,7 +751,37 @@
       "sync": {
         "enabled": true
       },
+      "altstore": "https://spotmark.vps.giraycoskun.dev/altstore.json",
       "snapshot": {
+        "listing": {
+          "name": "Spotmark",
+          "bundleIdentifier": "dev.giraycoskun.spotmark",
+          "developerName": "Giray Coskun",
+          "subtitle": "Google Maps places, saved locally",
+          "localizedDescription": "Spotmark is a local-first tagging and search companion for Google Maps. Save places through the system share sheet, import Google Takeout Saved lists, organize places with lists and tags, search locally, view saved places on a map and hand navigation to Google Maps. No account, cloud sync or paid credentials are required.\n\nThis is a sideload build for AltStore and SideStore. Sign in with your own Apple ID; no paid Apple Developer account is required. The app and its Save to Spotmark Share Extension share one App Group, so keep the extension enabled when signing.",
+          "iconURL": "https://spotmark.vps.giraycoskun.dev/assets/altstore-icon.png",
+          "tintColor": "#D9552A",
+          "category": "travel",
+          "screenshots": [
+            "https://spotmark.vps.giraycoskun.dev/assets/screenshots/01-places.jpg",
+            "https://spotmark.vps.giraycoskun.dev/assets/screenshots/07-map.jpg",
+            "https://spotmark.vps.giraycoskun.dev/assets/screenshots/10-share-extension.jpg"
+          ],
+          "versions": [
+            {
+              "downloadURL": "https://spotmark.vps.giraycoskun.dev/altstore/Spotmark-0.1.0.ipa",
+              "size": 1576675,
+              "version": "0.1.0",
+              "date": "2026-12-29T14:27:12Z",
+              "localizedDescription": "Local-first iOS place library with Google Takeout CSV/GeoJSON import, fuzzy\nsearch, list and tag filtering, map pins and Google Maps navigation handoff.\n`SpotmarkShare` Share Extension in the system share sheet with a review form\nthat saves places through the shared App Group container.\nNative iOS CI and tag-driven sideload release workflow with Share Extension\npackaging, ad-hoc App Group signing, IPA verification and AltStore source.",
+              "minOSVersion": "17.0"
+            }
+          ],
+          "appPermissions": {
+            "entitlements": [],
+            "privacy": []
+          }
+        },
         "description": null,
         "homepage": null,
         "topics": [],

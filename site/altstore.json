@@ -1,6 +1,7 @@
 {
   "name": "Giray Coşkun’s Apps",
   "identifier": "dev.giraycoskun.apps.source",
+  "iconURL": "https://raw.githubusercontent.com/giraycoskun/apps/main/site/assets/source-icon.png",
   "website": "https://giraycoskun.github.io/apps/",
   "apps": [
     {

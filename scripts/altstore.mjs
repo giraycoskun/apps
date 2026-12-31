@@ -22,7 +22,9 @@ export async function fetchListing(app) {
 export function renderFeed(rows) {
   const apps=rows.map(a=>a.snapshot.listing)
   assert.equal(new Set(apps.map(a=>a.bundleIdentifier)).size,apps.length)
+  assert(fs.existsSync('site/assets/source-icon.png'))
   const source={name:'Giray Coşkun’s Apps',identifier:'dev.giraycoskun.apps.source',
+    iconURL:'https://raw.githubusercontent.com/giraycoskun/apps/main/site/assets/source-icon.png',
     website:'https://giraycoskun.github.io/apps/',apps,news:[]}
   fs.writeFileSync('site/altstore.json',JSON.stringify(source,null,2)+'\n')
 }

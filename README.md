@@ -36,4 +36,4 @@ Only after app-owner approval, install a GitHub App on selected app repositories
 
 With dry_run off, the automation updates only .github/workflows/app-repo-notify.yml from templates/app-repo-notify.yml on the reserved workspace/notify branch via the GitHub API. It opens or reuses a PR for review. It never merges or writes to the default branch.
 
-In each participating app, add WORKSPACE_DISPATCH_TOKEN as an Actions secret containing a fine-grained token scoped only to giraycoskun/apps with Contents read/write for repository dispatch. Rotate before expiry. After PR approval and merge, pushes to main or master and published releases notify the workspace.
+The separate giraycoskun-catalog-notify GitHub App has Contents read/write only on giraycoskun/apps. Store its ID and PEM as CATALOG_NOTIFY_ID and CATALOG_NOTIFY_PRIVATE_KEY in each approved app repository. Pushes to the default branch and published releases mint a temporary installation token to dispatch app-updated. The daily refresh also covers events suppressed by GitHub Actions.

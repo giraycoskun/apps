@@ -45,7 +45,7 @@
         "https://images.giraycoskun.dev/ss-tally-settings.png"
       ],
       "sync": {
-        "enabled": false
+        "enabled": true
       },
       "snapshot": {
         "description": "A simple habit tracking app for iOS ",
@@ -242,7 +242,7 @@
         "https://raw.githubusercontent.com/giraycoskun/hubblarr/main/public/screenshots/pwa-dashboard.webp"
       ],
       "sync": {
-        "enabled": false
+        "enabled": true
       },
       "snapshot": {
         "description": null,
@@ -511,7 +511,7 @@
         "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/11-google-maps-handoff.jpg"
       ],
       "sync": {
-        "enabled": false
+        "enabled": true
       },
       "snapshot": {
         "description": null,

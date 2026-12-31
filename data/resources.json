@@ -441,7 +441,7 @@
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/ci.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52966222952"
       },
       {
@@ -455,7 +455,7 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/pages.yml",
-        "status": "queued",
+        "status": "success",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52966222948"
       }
     ],
@@ -605,6 +605,14 @@
       ],
       "versions": [
         {
+          "downloadURL": "https://spotmark.vps.giraycoskun.dev/altstore/Spotmark-0.1.1.ipa",
+          "size": 1570139,
+          "version": "0.1.1",
+          "date": "2026-12-31T12:44:33Z",
+          "localizedDescription": "Takeout CSV and GeoJSON imports now request file copies inside LiveContainer\nguests, so choosing files in the Files picker and tapping Open returns the\nselection instead of stalling.\nPicked files are read through `NSFileCoordinator` off the main thread, so\nFiles and iCloud Drive URLs load correctly, with a reading indicator while\nselected files are processed.",
+          "minOSVersion": "17.0"
+        },
+        {
           "downloadURL": "https://spotmark.vps.giraycoskun.dev/altstore/Spotmark-0.1.0.ipa",
           "size": 1576675,
           "version": "0.1.0",
@@ -632,6 +640,7 @@
       "published": "2026-12-29T14:27:17Z"
     },
     "tags": [
+      "ios-v0.1.1",
       "ios-v0.1.0"
     ],
     "workflows": [
@@ -640,14 +649,14 @@
         "path": ".github/workflows/app-repo-notify.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/app-repo-notify.yml",
         "status": "success",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52964031468"
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531710"
       },
       {
         "name": "iOS CI",
         "path": ".github/workflows/ios-ci.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/ios-ci.yml",
-        "status": "pending",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52964031343"
+        "status": "queued",
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531791"
       },
       {
         "name": "iOS release",
@@ -659,8 +668,8 @@
         "name": "Website and docs",
         "path": ".github/workflows/website.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/website.yml",
-        "status": "success",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52964031474"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531693"
       }
     ],
     "assets": [

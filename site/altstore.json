@@ -256,6 +256,14 @@
       ],
       "versions": [
         {
+          "downloadURL": "https://spotmark.vps.giraycoskun.dev/altstore/Spotmark-0.1.1.ipa",
+          "size": 1570139,
+          "version": "0.1.1",
+          "date": "2026-12-31T12:44:33Z",
+          "localizedDescription": "Takeout CSV and GeoJSON imports now request file copies inside LiveContainer\nguests, so choosing files in the Files picker and tapping Open returns the\nselection instead of stalling.\nPicked files are read through `NSFileCoordinator` off the main thread, so\nFiles and iCloud Drive URLs load correctly, with a reading indicator while\nselected files are processed.",
+          "minOSVersion": "17.0"
+        },
+        {
           "downloadURL": "https://spotmark.vps.giraycoskun.dev/altstore/Spotmark-0.1.0.ipa",
           "size": 1576675,
           "version": "0.1.0",

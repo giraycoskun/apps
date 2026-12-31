@@ -134,7 +134,7 @@
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/ci.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Tally/actions/runs/52963642135"
       },
       {
@@ -147,7 +147,7 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/pages.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Tally/actions/runs/52963642140"
       }
     ],
@@ -441,7 +441,7 @@
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/ci.yml",
-        "status": "in_progress",
+        "status": "failure",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963666869"
       },
       {
@@ -455,7 +455,7 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/pages.yml",
-        "status": "queued",
+        "status": "success",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963666940"
       }
     ],
@@ -639,7 +639,7 @@
         "name": "Notify apps workspace",
         "path": ".github/workflows/app-repo-notify.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/app-repo-notify.yml",
-        "status": "queued",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52963702590"
       },
       {
@@ -659,7 +659,7 @@
         "name": "Website and docs",
         "path": ".github/workflows/website.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/website.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52963702600"
       }
     ],

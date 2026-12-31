@@ -435,14 +435,14 @@
         "path": ".github/workflows/app-repo-notify.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/app-repo-notify.yml",
         "status": "success",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963910014"
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52965027873"
       },
       {
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/ci.yml",
-        "status": "failure",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963666869"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52965027781"
       },
       {
         "name": "iOS release",
@@ -455,8 +455,8 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/pages.yml",
-        "status": "success",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963666940"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52965027878"
       }
     ],
     "assets": [
@@ -659,7 +659,7 @@
         "name": "Website and docs",
         "path": ".github/workflows/website.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/website.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52964031474"
       }
     ],

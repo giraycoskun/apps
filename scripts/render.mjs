@@ -25,7 +25,7 @@ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll
 const link=(url,label)=>`<a href="${esc(url)}">${esc(label)}</a>`
 const cards=rows.map(a=>{
   const {assets,release}=a.snapshot
-  const shots=assets.filter(i=>i.source.includes('/altstore/screenshots/'))
+  const shots=assets.filter(i=>i.source.includes('/altstore/screenshots/') || i.source.includes('/screenshots/ios/')).slice(0,3)
   const icon=assets.find(i=>i.source.endsWith('/altstore/icon-512.png'))||assets[0]
   return `<article><header>${icon?'<img width="66" height="66" alt="" src="'+esc(icon.file)+'">':''}
   <div><small>${esc(a.platforms.join(' · '))}</small><h2>${esc(a.name)}</h2></div></header>

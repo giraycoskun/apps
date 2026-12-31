@@ -443,12 +443,320 @@
         ],
         "skipped": []
       }
+    },
+    {
+      "slug": "spotmark",
+      "name": "Spotmark",
+      "description": "Save, tag and search Google Maps places locally on iPhone.",
+      "repo": "giraycoskun/Spotmark",
+      "defaultBranch": "main",
+      "platforms": [
+        "iOS"
+      ],
+      "homepage": "https://spotmark.vps.giraycoskun.dev/",
+      "docsUrl": "https://spotmark.vps.giraycoskun.dev/docs/",
+      "liveUrls": [
+        "https://spotmark.vps.giraycoskun.dev/"
+      ],
+      "releasePattern": "latest",
+      "tagPattern": "*",
+      "workflows": [
+        "ios-ci.yml",
+        "ios-release.yml",
+        "website.yml"
+      ],
+      "checks": [
+        "ios-ci.yml"
+      ],
+      "assets": [
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/assets/logo.svg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/01-places.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/02-search.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/03-place-detail.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/04-edit-place.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/05-import.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/06-import-preview.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/07-map.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/08-settings.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/09-share-sheet.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/10-share-extension.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/11-google-maps-handoff.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/ios/Spotmark/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/ios/altstore/icon-512.png",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/01-places.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/02-search.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/03-place-detail.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/04-edit-place.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/05-import.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/06-import-preview.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/07-map.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/08-settings.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/09-share-sheet.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/10-share-extension.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/11-google-maps-handoff.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/altstore-icon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/app-icon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/apple-touch-icon.png",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/logo.svg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/01-places.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/02-search.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/03-place-detail.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/04-edit-place.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/05-import.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/06-import-preview.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/07-map.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/08-settings.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/09-share-sheet.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/10-share-extension.jpg",
+        "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/11-google-maps-handoff.jpg"
+      ],
+      "sync": {
+        "enabled": false
+      },
+      "snapshot": {
+        "description": null,
+        "homepage": null,
+        "topics": [],
+        "default_branch": "main",
+        "language": "Swift",
+        "visibility": "public",
+        "archived": false,
+        "release": {
+          "tag": "ios-v0.1.0",
+          "url": "https://github.com/giraycoskun/Spotmark/releases/tag/ios-v0.1.0",
+          "notes": "## Spotmark for iOS v0.1.0\n\nSideload IPA for **AltStore**, **SideStore** or a self-signed Xcode build. No paid Apple Developer account is required.\n\nThe app and the **Save to Spotmark** Share Extension share an App Group so places saved from the system share sheet appear in the app. The IPA carries an ad-hoc signature with that App Group so your sideloader can discover and provision it; your own Apple ID replaces that signature when you install.\n\n### What's new\n\n### Added\n\n- Local-first iOS place library with Google Takeout CSV/GeoJSON import, fuzzy\n  search, list and tag filtering, map pins and Google Maps navigation handoff.\n- `SpotmarkShare` Share Extension in the system share sheet with a review form\n  that saves places through the shared App Group container.\n- Native iOS CI and tag-driven sideload release workflow with Share Extension\n  packaging, ad-hoc App Group signing, IPA verification and AltStore source.\n\n### Install\n\n1. Install [AltStore](https://altstore.io/) (or [SideStore](https://sidestore.io/)) and keep AltServer available for refreshes.\n2. Download `Spotmark.ipa` below, or add the AltStore source:\n   `https://raw.githubusercontent.com/giraycoskun/Sportmark/main/ios/altstore.json`\n3. In AltStore, open **My Apps**, tap **+**, choose the IPA and sign in with your Apple ID.\n4. Keep the **Save to Spotmark** Share Extension enabled when signing. Removing it removes Spotmark from the system share sheet.\n5. Keep Background App Refresh enabled so AltStore can renew the 7-day free-account signature.\n\nFree Apple IDs can sign at most three sideloaded apps, and builds expire after seven days unless refreshed. The app and Share Extension use separate App IDs and share one App Group provisioned by your sideloader.\n\n### Build details\n\n- Bundle ID: `dev.giraycoskun.spotmark`\n- Share Extension bundle ID: `dev.giraycoskun.spotmark.share`\n- App Group: `group.dev.giraycoskun.spotmark`\n- Minimum iOS: 17.0\n- IPA size: 1576675 bytes\n- SHA-256: `d5960180b12156b8a78669615ae42f94c69b6f1cb8be540e5c443428427c1fa5`\n",
+          "published": "2026-12-29T14:27:17Z"
+        },
+        "tags": [
+          "ios-v0.1.0"
+        ],
+        "workflows": [
+          {
+            "name": "iOS CI",
+            "path": ".github/workflows/ios-ci.yml",
+            "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/ios-ci.yml",
+            "status": "success",
+            "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52824686393"
+          },
+          {
+            "name": "iOS release",
+            "path": ".github/workflows/ios-release.yml",
+            "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/ios-release.yml",
+            "status": "No runs"
+          },
+          {
+            "name": "Website and docs",
+            "path": ".github/workflows/website.yml",
+            "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/website.yml",
+            "status": "success",
+            "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52824686391"
+          }
+        ],
+        "assets": [
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/assets/logo.svg",
+            "file": "assets/spotmark-docs-assets-logo.svg",
+            "size": 555
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/01-places.jpg",
+            "file": "assets/spotmark-docs-screenshots-01-places.jpg",
+            "size": 182165
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/02-search.jpg",
+            "file": "assets/spotmark-docs-screenshots-02-search.jpg",
+            "size": 94286
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/03-place-detail.jpg",
+            "file": "assets/spotmark-docs-screenshots-03-place-detail.jpg",
+            "size": 171325
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/04-edit-place.jpg",
+            "file": "assets/spotmark-docs-screenshots-04-edit-place.jpg",
+            "size": 135372
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/05-import.jpg",
+            "file": "assets/spotmark-docs-screenshots-05-import.jpg",
+            "size": 209554
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/06-import-preview.jpg",
+            "file": "assets/spotmark-docs-screenshots-06-import-preview.jpg",
+            "size": 178214
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/07-map.jpg",
+            "file": "assets/spotmark-docs-screenshots-07-map.jpg",
+            "size": 205691
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/08-settings.jpg",
+            "file": "assets/spotmark-docs-screenshots-08-settings.jpg",
+            "size": 173132
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/09-share-sheet.jpg",
+            "file": "assets/spotmark-docs-screenshots-09-share-sheet.jpg",
+            "size": 66057
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/10-share-extension.jpg",
+            "file": "assets/spotmark-docs-screenshots-10-share-extension.jpg",
+            "size": 72838
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/docs/screenshots/11-google-maps-handoff.jpg",
+            "file": "assets/spotmark-docs-screenshots-11-google-maps-handoff.jpg",
+            "size": 140533
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/ios/Spotmark/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+            "file": "assets/spotmark-ios-Spotmark-Resources-Assets.xcassets-AppIcon.appiconset-AppIcon.png",
+            "size": 949934
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/ios/altstore/icon-512.png",
+            "file": "assets/spotmark-ios-altstore-icon-512.png",
+            "size": 263081
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/01-places.jpg",
+            "file": "assets/spotmark-screenshots-ios-01-places.jpg",
+            "size": 182165
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/02-search.jpg",
+            "file": "assets/spotmark-screenshots-ios-02-search.jpg",
+            "size": 94286
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/03-place-detail.jpg",
+            "file": "assets/spotmark-screenshots-ios-03-place-detail.jpg",
+            "size": 171325
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/04-edit-place.jpg",
+            "file": "assets/spotmark-screenshots-ios-04-edit-place.jpg",
+            "size": 135372
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/05-import.jpg",
+            "file": "assets/spotmark-screenshots-ios-05-import.jpg",
+            "size": 209554
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/06-import-preview.jpg",
+            "file": "assets/spotmark-screenshots-ios-06-import-preview.jpg",
+            "size": 178214
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/07-map.jpg",
+            "file": "assets/spotmark-screenshots-ios-07-map.jpg",
+            "size": 205691
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/08-settings.jpg",
+            "file": "assets/spotmark-screenshots-ios-08-settings.jpg",
+            "size": 173132
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/09-share-sheet.jpg",
+            "file": "assets/spotmark-screenshots-ios-09-share-sheet.jpg",
+            "size": 66057
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/10-share-extension.jpg",
+            "file": "assets/spotmark-screenshots-ios-10-share-extension.jpg",
+            "size": 72838
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/screenshots/ios/11-google-maps-handoff.jpg",
+            "file": "assets/spotmark-screenshots-ios-11-google-maps-handoff.jpg",
+            "size": 140533
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/altstore-icon.png",
+            "file": "assets/spotmark-website-assets-altstore-icon.png",
+            "size": 263081
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/app-icon.png",
+            "file": "assets/spotmark-website-assets-app-icon.png",
+            "size": 288552
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/apple-touch-icon.png",
+            "file": "assets/spotmark-website-assets-apple-touch-icon.png",
+            "size": 38374
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/logo.svg",
+            "file": "assets/spotmark-website-assets-logo.svg",
+            "size": 555
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/01-places.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-01-places.jpg",
+            "size": 182165
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/02-search.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-02-search.jpg",
+            "size": 94286
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/03-place-detail.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-03-place-detail.jpg",
+            "size": 171325
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/04-edit-place.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-04-edit-place.jpg",
+            "size": 135372
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/05-import.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-05-import.jpg",
+            "size": 209554
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/06-import-preview.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-06-import-preview.jpg",
+            "size": 178214
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/07-map.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-07-map.jpg",
+            "size": 205691
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/08-settings.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-08-settings.jpg",
+            "size": 173132
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/09-share-sheet.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-09-share-sheet.jpg",
+            "size": 66057
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/10-share-extension.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-10-share-extension.jpg",
+            "size": 72838
+          },
+          {
+            "source": "https://raw.githubusercontent.com/giraycoskun/Spotmark/main/website/assets/screenshots/11-google-maps-handoff.jpg",
+            "file": "assets/spotmark-website-assets-screenshots-11-google-maps-handoff.jpg",
+            "size": 140533
+          }
+        ],
+        "skipped": []
+      }
     }
   ],
-  "needs_review": [
-    {
-      "name": "Spotmark",
-      "reason": "Public repository could not be verified under giraycoskun."
-    }
-  ]
+  "needs_review": []
 }

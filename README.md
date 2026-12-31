@@ -9,8 +9,9 @@ Each app owns its source, releases, tags, issues, secrets and deployment configu
 | --- | --- | --- | --- | --- |
 | [Tally](https://github.com/giraycoskun/Tally) | iOS, Web, Server | [v1.4.2](https://github.com/giraycoskun/Tally/releases/tag/v1.4.2) | [success](https://github.com/giraycoskun/Tally/actions/runs/52944314579) | [Docs](https://giraycoskun.github.io/Tally/) |
 | [Hubblarr](https://github.com/giraycoskun/hubblarr) | iOS, Web, Server | [ios-v0.5.4](https://github.com/giraycoskun/hubblarr/releases/tag/ios-v0.5.4) | [success](https://github.com/giraycoskun/hubblarr/actions/runs/52477621446) | [Docs](https://giraycoskun.github.io/hubblarr/) |
+| [Spotmark](https://github.com/giraycoskun/Spotmark) | iOS | [ios-v0.1.0](https://github.com/giraycoskun/Spotmark/releases/tag/ios-v0.1.0) | [success](https://github.com/giraycoskun/Spotmark/actions/runs/52824686393) | [Docs](https://spotmark.vps.giraycoskun.dev/docs/) |
 
-**needs_review** · Spotmark — Public repository could not be verified under giraycoskun.
+
 <!-- end -->
 
 ## Updating the catalog

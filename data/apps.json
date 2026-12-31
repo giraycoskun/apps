@@ -177,7 +177,7 @@
             "path": ".github/workflows/app-repo-notify.yml",
             "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/app-repo-notify.yml",
             "status": "success",
-            "run": "https://github.com/giraycoskun/Tally/actions/runs/52963642127"
+            "run": "https://github.com/giraycoskun/Tally/actions/runs/52963915044"
           },
           {
             "name": "CI",
@@ -542,7 +542,7 @@
             "path": ".github/workflows/app-repo-notify.yml",
             "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/app-repo-notify.yml",
             "status": "success",
-            "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963666812"
+            "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52963910014"
           },
           {
             "name": "CI",

@@ -134,7 +134,7 @@
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/ci.yml",
-        "status": "queued",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Tally/actions/runs/53267718675"
       },
       {
@@ -147,7 +147,7 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/pages.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/Tally/actions/runs/53267718678"
       }
     ],
@@ -435,14 +435,14 @@
         "path": ".github/workflows/app-repo-notify.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/app-repo-notify.yml",
         "status": "success",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52966222947"
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/53268024402"
       },
       {
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/ci.yml",
-        "status": "success",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52966222952"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/53268024373"
       },
       {
         "name": "iOS release",
@@ -455,8 +455,8 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/pages.yml",
-        "status": "success",
-        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/52966222948"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/hubblarr/actions/runs/53268024360"
       }
     ],
     "assets": [

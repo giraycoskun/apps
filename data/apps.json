@@ -177,14 +177,14 @@
             "path": ".github/workflows/app-repo-notify.yml",
             "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/app-repo-notify.yml",
             "status": "success",
-            "run": "https://github.com/giraycoskun/Tally/actions/runs/52963915044"
+            "run": "https://github.com/giraycoskun/Tally/actions/runs/53267718728"
           },
           {
             "name": "CI",
             "path": ".github/workflows/ci.yml",
             "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/ci.yml",
-            "status": "success",
-            "run": "https://github.com/giraycoskun/Tally/actions/runs/52963642135"
+            "status": "queued",
+            "run": "https://github.com/giraycoskun/Tally/actions/runs/53267718675"
           },
           {
             "name": "iOS release",
@@ -196,8 +196,8 @@
             "name": "Docs",
             "path": ".github/workflows/pages.yml",
             "url": "https://github.com/giraycoskun/Tally/blob/main/.github/workflows/pages.yml",
-            "status": "success",
-            "run": "https://github.com/giraycoskun/Tally/actions/runs/52963642140"
+            "status": "in_progress",
+            "run": "https://github.com/giraycoskun/Tally/actions/runs/53267718678"
           }
         ],
         "assets": [

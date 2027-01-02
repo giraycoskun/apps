@@ -8,8 +8,8 @@ Each app owns its source, releases, tags, issues, secrets and deployment configu
 | App | Platforms | Release | CI | Documentation |
 | --- | --- | --- | --- | --- |
 | [Tally](https://github.com/giraycoskun/Tally) | iOS, Web, Server | [v1.4.2](https://github.com/giraycoskun/Tally/releases/tag/v1.4.2) | [success](https://github.com/giraycoskun/Tally/actions/runs/53267718675) | [Docs](https://giraycoskun.github.io/Tally/) |
-| [Hubblarr](https://github.com/giraycoskun/hubblarr) | iOS, Web, Server | [ios-v0.5.4](https://github.com/giraycoskun/hubblarr/releases/tag/ios-v0.5.4) | [in_progress](https://github.com/giraycoskun/hubblarr/actions/runs/53268024373) | [Docs](https://giraycoskun.github.io/hubblarr/) |
-| [Spotmark](https://github.com/giraycoskun/Spotmark) | iOS | [ios-v0.1.1](https://github.com/giraycoskun/Spotmark/releases/tag/ios-v0.1.1) | [success](https://github.com/giraycoskun/Spotmark/actions/runs/52970531791) | [Docs](https://spotmark.vps.giraycoskun.dev/docs/) |
+| [Hubblarr](https://github.com/giraycoskun/hubblarr) | iOS, Web, Server | [ios-v0.5.4](https://github.com/giraycoskun/hubblarr/releases/tag/ios-v0.5.4) | [success](https://github.com/giraycoskun/hubblarr/actions/runs/53268024373) | [Docs](https://giraycoskun.github.io/hubblarr/) |
+| [Spotmark](https://github.com/giraycoskun/Spotmark) | iOS | [ios-v0.1.1](https://github.com/giraycoskun/Spotmark/releases/tag/ios-v0.1.1) | [in_progress](https://github.com/giraycoskun/Spotmark/actions/runs/53268254174) | [Docs](https://spotmark.vps.giraycoskun.dev/docs/) |
 
 
 <!-- end -->

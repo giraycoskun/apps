@@ -441,7 +441,7 @@
         "name": "CI",
         "path": ".github/workflows/ci.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/ci.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/53268024373"
       },
       {
@@ -455,7 +455,7 @@
         "name": "Docs",
         "path": ".github/workflows/pages.yml",
         "url": "https://github.com/giraycoskun/hubblarr/blob/main/.github/workflows/pages.yml",
-        "status": "in_progress",
+        "status": "success",
         "run": "https://github.com/giraycoskun/hubblarr/actions/runs/53268024360"
       }
     ],
@@ -649,14 +649,14 @@
         "path": ".github/workflows/app-repo-notify.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/app-repo-notify.yml",
         "status": "success",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531710"
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/53268254139"
       },
       {
         "name": "iOS CI",
         "path": ".github/workflows/ios-ci.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/ios-ci.yml",
-        "status": "success",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531791"
+        "status": "in_progress",
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/53268254174"
       },
       {
         "name": "iOS release",
@@ -669,7 +669,7 @@
         "path": ".github/workflows/website.yml",
         "url": "https://github.com/giraycoskun/Spotmark/blob/main/.github/workflows/website.yml",
         "status": "success",
-        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/52970531693"
+        "run": "https://github.com/giraycoskun/Spotmark/actions/runs/53268254150"
       }
     ],
     "assets": [
